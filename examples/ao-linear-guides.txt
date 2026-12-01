@@ -1,0 +1,6 @@
+# Illustrative two-column guide; replace indices for the actual OpenMX basis.
+# CWF column (1-based)   AO index (1-based)   real coefficient
+1 1 1.0
+1 2 1.0
+2 3 1.0
+2 4 -1.0

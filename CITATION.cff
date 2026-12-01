@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it."
+title: "OpenMX2RESPACK: OpenMX to RESPACK Converter"
+type: software
+authors:
+  - family-names: Fukuda
+    given-names: Masahiro
+license: GPL-3.0-or-later
+repository-code: "https://github.com/mfukudaQED/OpenMX2RESPACK"
+keywords:
+  - electronic structure
+  - density functional theory
+  - constrained random phase approximation
+  - cRPA
+  - closest Wannier functions
+  - OpenMX
+  - RESPACK
+  - MPI
+  - OpenMP
+abstract: >-
+  A parallel converter for transforming OpenMX electronic-structure
+  and closest Wannier function data into native RESPACK input files
+  for RPA and constrained RPA calculations.

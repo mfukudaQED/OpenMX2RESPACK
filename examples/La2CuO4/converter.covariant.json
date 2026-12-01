@@ -1,0 +1,31 @@
+{
+    "input": {
+        "openmx_input": "La2CuO4_CWF5_FRESH_5k.dat",
+        "openmx_output": "La2CuO4-CWF5-5k.out",
+        "scfout": "La2CuO4-CWF5-5k.scfout",
+        "pao_directory": "/path/to/DFT_DATA19/PAO",
+        "cwf_amn": "La2CuO4-CWF5-5k_0.amn",
+        "cwf_eig": "La2CuO4-CWF5-5k_0.eig",
+        "cwf_win": "La2CuO4-CWF5-5k_0.win",
+        "openmx_stdout": "openmx.stdout",
+        "cwf_mmn": "La2CuO4-CWF5-5k_0.mmn"
+    },
+    "wavefunctions": {
+        "pw_cutoff_ry": 81,
+        "ks_solver": "elpa2",
+        "center_definition": "berry_mmn_polar"
+    },
+    "symmetry": {
+        "mode": "covariant",
+        "spglib_library": "/path/to/libsymspg.so",
+        "symprec_bohr": 1e-05,
+        "time_reversal": true
+    },
+    "parallel": {
+        "tile_rows": 17,
+        "memory_limit_mib_per_rank": 512
+    },
+    "output": {
+        "directory": "respack_covariant"
+    }
+}

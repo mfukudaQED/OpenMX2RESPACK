@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img" aria-labelledby="title desc">
+<title id="title">OpenMX2RESPACK workflow</title><desc id="desc">OpenMX generates SCFOUT and CWF data. OpenMX2RESPACK reconstructs and projects wavefunctions. RESPACK calculates screening and effective interactions.</desc>
+<rect width="1040" height="360" rx="18" fill="#f5f8fc"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="32" y="38" font-size="12" font-weight="bold" letter-spacing="2" fill="#526578">FIRST-PRINCIPLES WORKFLOW</text>
+<g fill="#fff" stroke="#c8d5e3"><rect x="28" y="66" width="252" height="202" rx="12"/><rect x="350" y="66" width="340" height="202" rx="12"/><rect x="760" y="66" width="252" height="202" rx="12"/></g>
+<g font-weight="bold" font-size="12" letter-spacing="1.5"><text x="48" y="92" fill="#32689a">01 · ELECTRONIC STRUCTURE</text><text x="370" y="92" fill="#6659a5">02 · CONVERSION</text><text x="780" y="92" fill="#207a66">03 · SCREENING</text></g>
+<g fill="#172b42" font-size="27" font-weight="bold"><text x="48" y="128">OpenMX</text><text x="370" y="128">OpenMX2RESPACK</text><text x="780" y="128">RESPACK</text></g>
+<g fill="#40566d" font-size="15"><text x="48" y="158">DFT in localized PAO basis</text><text x="48" y="185">Closest Wannier functions</text><text x="48" y="212">SCFOUT · AMN · EIG · WIN</text><text x="48" y="239">PAO data · MMN</text>
+<text x="370" y="158">KS eigensolver · CWF reconstruction</text><text x="370" y="185">PAO → plane-wave projection</text><text x="370" y="212">k-point and symmetry mapping</text><text x="370" y="239">MPI / OpenMP</text>
+<text x="780" y="158">RPA and constrained RPA</text><text x="780" y="185">Dielectric response</text><text x="780" y="212">Screened interactions</text><text x="780" y="239">U, U′, J, V</text></g>
+<g fill="#526578"><path d="M290 159h42v-6l12 10-12 10v-6h-42z"/><path d="M700 159h42v-6l12 10-12 10v-6h-42z"/></g>
+<g font-size="12" fill="#526578" text-anchor="middle"><text x="317" y="146">input</text><text x="727" y="146">native</text></g>
+<rect x="350" y="282" width="340" height="47" rx="9" fill="#e8e5f6"/>
+<text x="520" y="302" font-size="11" font-weight="bold" fill="#6659a5" text-anchor="middle">OUTPUT</text><text x="520" y="319" font-size="14" fill="#352b65" text-anchor="middle">dir-wfn  ·  dir-wan  ·  COMPLETE</text>
+</g></svg>

@@ -1,0 +1,22 @@
+# Local build products and calculation data
+/build/
+/omx2respack
+/omx2respack-elpa2
+*.o
+*.d
+*.mod
+*.scfout
+*.amn
+*.eig
+*.mmn
+*.stdout
+*.stderr
+/dir-wfn/
+/dir-wan/
+/dir-eps/
+/dir-intW/
+/dir-intJ/
+/dir-model/
+/respack/
+/respack_covariant/
+/tmp_*/

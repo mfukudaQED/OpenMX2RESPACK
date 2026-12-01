@@ -1,0 +1,14 @@
+&param_chiqw
+ Ecut_for_eps=3.0D0,
+ N_CALC_BAND=130,
+ Num_freq_grid=1,
+ Green_func_delt=0.1D0,
+ ttrhdrn_dmna=0.001D0,
+ ttrhdrn_dmnr=0.001D0,
+ Max_excitation_energy=200.0D0,
+ shift_ef=0.0D0,
+ flg_cRPA=1,
+ flg_calc_type=0,
+ n_calc_q=0,
+ MPI_num_qcomm=7
+/

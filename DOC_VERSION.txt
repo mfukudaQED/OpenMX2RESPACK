@@ -1,0 +1,1 @@
+General-environment source distribution prepared 2026-12-02; computational revision in SOURCE_VERSION.txt.

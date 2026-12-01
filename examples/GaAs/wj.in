@@ -1,0 +1,6 @@
+&param_calc_int
+ calc_ifreq=1,
+ ix_intJ_min=0, ix_intJ_max=0,
+ iy_intJ_min=0, iy_intJ_max=0,
+ iz_intJ_min=0, iz_intJ_max=0
+/

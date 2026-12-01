@@ -1,0 +1,9 @@
+&param_chiqw
+ Ecut_for_eps=10.0D0,
+ N_CALC_BAND=70,
+ Num_freq_grid=1,
+ flg_cRPA=1,
+ flg_calc_type=0,
+ n_calc_q=0,
+ MPI_num_qcomm=4
+/

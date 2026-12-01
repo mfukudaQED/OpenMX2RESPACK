@@ -1,0 +1,31 @@
+{
+    "input": {
+        "openmx_input": "material.dat",
+        "openmx_output": "material.out",
+        "scfout": "material.scfout",
+        "pao_directory": "/path/to/DFT_DATA/PAO",
+        "cwf_amn": "material_0.amn",
+        "cwf_eig": "material_0.eig",
+        "cwf_win": "material_0.win",
+        "openmx_stdout": "openmx.stdout",
+        "cwf_mmn": "material_0.mmn"
+    },
+    "wavefunctions": {
+        "pw_cutoff_ry": 80,
+        "ks_solver": "lapack",
+        "center_definition": "berry_mmn_polar"
+    },
+    "symmetry": {
+        "mode": "auto",
+        "spglib_library": "/path/to/libsymspg.so",
+        "symprec_bohr": 0.00001,
+        "time_reversal": true
+    },
+    "parallel": {
+        "tile_rows": 17,
+        "memory_limit_mib_per_rank": 512
+    },
+    "output": {
+        "directory": "respack"
+    }
+}
